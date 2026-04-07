@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <p>In JavaScript, <b>toLowerCase()</b> is a string method used to convert all the characters in a string to lowercase letters.</p>
+</body>
+<script>
+    function action(signal) {
+        let trafficSignal = signal.toLowerCase(); 
+    if (trafficSignal == "green") {
+        return "GO!"
+    }
+    else if (trafficSignal == "yellow") {
+        return "SLOW DOWN";
+    }
+    else if (trafficSignal == "red") {
+        return "STOP!";
+    }
+    else if (trafficSignal == "flashing red") {
+        return "STOP AND PROCEED WITH CAUTION";
+    }
+    else {
+        return "INVALID SIGNAL";
+    }
+}
+    let signalInput = prompt("Enter Signal");
+    let result = action(signalInput);
+    console.log(result);
+</script>
+</html>
